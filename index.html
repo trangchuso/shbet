@@ -3032,7 +3032,17 @@
     color: #008ba3;
 }
 
-.auth-logo { text-align: center; margin-bottom: 20px; }
+.auth-logo {
+    display: block;      /* Bắt buộc phải có để dùng margin di chuyển logo */
+    
+    /* 1. CĂN CHỈNH CHIỀU NGANG (TRÁI / PHẢI) */
+    margin-left: 100px;   /* Đẩy logo sang bên phải (Tăng số này logo sẽ dịch sang phải) */
+    margin-right: 0px;   /* Đẩy logo sang bên trái */
+
+    /* 2. CĂN CHỈNH CHIỀU DỌC (TRÊN / DƯỚI) */
+    margin-top: 10px;    /* Đẩy logo xuống dưới (Cách mép trên của form) */
+    margin-bottom: 20px; /* Tạo khoảng cách giữa logo và các ô nhập liệu bên dưới */
+}
 
 /* Tabs Đăng ký / Đăng nhập */
 .auth-tabs { display: flex; margin-bottom: 15px; border-radius: 20px; overflow: hidden; border: 1px solid #008ba3; }
@@ -4930,7 +4940,7 @@
         <span class="auth-close-btn" onclick="closeAuthModal()">&times;</span>
         
         <div class="auth-logo">
-            <img src="link_logo_shbet.png" alt="Logo" style="height: 50px;">
+            <img src="SHBET_files/logo.png" alt="Logo" style="height: 50px;">
         </div>
 
         <div class="auth-tabs">
@@ -4973,7 +4983,7 @@
 
 <script>
         // Đường dẫn Google Apps Script Web App của bạn
-        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzvZAdPow6ezs6ekWS5773XYiDwyMQjpn-gtGv_rLU5EFIGdgsrfOUDleRod0sFhO8/exec";
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyELCXovJuf4mTX5TYOv6u59iKOiYLyLn3jXyUnVmkOE_HeWzvaGc0dfSTDkDIVDV4O9g/exec";
 
         // 1. Hàm mở Modal Form
         function openAuthModal(type) {
